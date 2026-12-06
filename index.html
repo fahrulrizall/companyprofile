@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="PT Codart Solutions — Software house dan digital product studio yang berfokus pada pengembangan aplikasi web, mobile, UI/UX design, dan sistem enterprise yang skalabel." />
+  <title>PT Codart Solutions — Software House &amp; Digital Product Studio</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+</head>
+<body>
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#hero" class="brand" aria-label="Codart Solutions Home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="32" height="32" rx="9" fill="url(#codart-grad)" />
+            <path d="M13.2 11L8.5 16L13.2 21" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M18.8 11L23.5 16L18.8 21" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M17.2 9.5L14.8 22.5" stroke="#93C5FD" stroke-width="2.2" stroke-linecap="round" />
+            <defs>
+              <linearGradient id="codart-grad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#2563EB" />
+                <stop offset="1" stop-color="#4F46E5" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand__text">Codart<span>Solutions</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi Utama">
+        <a href="#tentang" class="nav-link">Tentang</a>
+        <a href="#layanan" class="nav-link">Layanan</a>
+        <a href="#portofolio" class="nav-link is-hidden" hidden>Portofolio</a>
+        <a href="#proses" class="nav-link">Proses</a>
+        <a href="#tim" class="nav-link is-hidden" hidden>Tim</a>
+        <a href="#testimoni" class="nav-link is-hidden" hidden>Testimoni</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <a href="#kontak" class="btn btn--primary btn--sm">
+          <span>Mulai Proyek</span>
+          <i data-lucide="arrow-up-right" class="icon-sm"></i>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobileMenu">
+          <i data-lucide="menu" class="icon-md" id="menuIcon"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <div class="container mobile-menu__inner">
+        <a href="#tentang" class="mobile-link">Tentang Kami</a>
+        <a href="#layanan" class="mobile-link">Layanan</a>
+        <a href="#portofolio" class="mobile-link is-hidden" hidden>Portofolio</a>
+        <a href="#proses" class="mobile-link">Cara Kerja</a>
+        <a href="#tim" class="mobile-link is-hidden" hidden>Tim Inti</a>
+        <a href="#testimoni" class="mobile-link is-hidden" hidden>Testimoni</a>
+        <a href="#kontak" class="btn btn--primary btn--full">Konsultasi Gratis</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero" id="hero">
+      <div class="hero__bg-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero__content reveal">
+          <div class="eyebrow">
+            <span class="eyebrow__dot"></span>
+            <span>Software House &amp; Digital Product Studio</span>
+          </div>
+          <h1 class="hero__title">
+            Kami Membangun Produk Digital yang
+            <span class="text-gradient">Cepat, Skalabel,</span>
+            dan Berdampak.
+          </h1>
+          <p class="hero__subtitle">
+            PT Codart Solutions membantu startup hingga perusahaan enterprise merancang, mengembangkan, dan menskalakan aplikasi web, mobile, serta sistem bisnis modern dengan standar engineering terbaik.
+          </p>
+          <div class="hero__cta">
+            <a href="#kontak" class="btn btn--primary btn--lg">
+              <span>Konsultasi Gratis</span>
+              <i data-lucide="arrow-right" class="icon-sm"></i>
+            </a>
+            <a href="#portofolio" class="btn btn--outline btn--lg is-hidden" hidden>
+              <i data-lucide="layers" class="icon-sm"></i>
+              <span>Lihat Portofolio</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Visual Showcase -->
+        <div class="hero__showcase reveal">
+          <div class="hero__image-frame">
+            <img
+              src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1600&q=80"
+              alt="Tim software engineer Codart Solutions berkolaborasi membangun produk digital"
+              loading="eager"
+            />
+            <div class="hero__image-overlay"></div>
+
+            <!-- Floating Metric Badges -->
+            <div class="float-card float-card--top">
+              <div class="float-card__icon float-card__icon--blue">
+                <i data-lucide="shield-check" class="icon-sm"></i>
+              </div>
+              <div>
+                <p class="float-card__value">99.9% Uptime</p>
+                <p class="float-card__label">Cloud-Ready Architecture</p>
+              </div>
+            </div>
+
+            <div class="float-card float-card--bottom">
+              <div class="float-card__icon float-card__icon--green">
+                <i data-lucide="zap" class="icon-sm"></i>
+              </div>
+              <div>
+                <p class="float-card__value">2x Lebih Cepat</p>
+                <p class="float-card__label">Agile Sprint Delivery</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stats Bar -->
+          <div class="stats-bar">
+            <div class="stat-item">
+              <span class="stat-item__number" data-target="85" data-suffix="+">0+</span>
+              <span class="stat-item__label">Proyek Terselesaikan</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-item__number" data-target="98" data-suffix="%">0%</span>
+              <span class="stat-item__label">Tingkat Kepuasan Klien</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-item__number" data-target="6" data-suffix="+">0+</span>
+              <span class="stat-item__label">Tahun Pengalaman</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-item__number" data-target="28" data-suffix="+">0+</span>
+              <span class="stat-item__label">Engineer &amp; Desainer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CLIENT LOGOS (HIDDEN) ================= -->
+    <section class="clients is-hidden" aria-label="Klien dan Mitra Kami" hidden>
+      <div class="container">
+        <p class="clients__label">Dipercaya oleh tim teknologi dan bisnis inovatif</p>
+        <div class="clients__marquee">
+          <div class="clients__track">
+            <div class="client-badge"><i data-lucide="hexagon" class="icon-sm"></i><span>NusantaraPay</span></div>
+            <div class="client-badge"><i data-lucide="compass" class="icon-sm"></i><span>KaryaLogistik</span></div>
+            <div class="client-badge"><i data-lucide="activity" class="icon-sm"></i><span>MedikaCloud</span></div>
+            <div class="client-badge"><i data-lucide="box" class="icon-sm"></i><span>ArthaRetail</span></div>
+            <div class="client-badge"><i data-lucide="cpu" class="icon-sm"></i><span>SinarTech AI</span></div>
+            <div class="client-badge"><i data-lucide="globe" class="icon-sm"></i><span>EduVerve ID</span></div>
+            <!-- Duplicate for seamless loop -->
+            <div class="client-badge" aria-hidden="true"><i data-lucide="hexagon" class="icon-sm"></i><span>NusantaraPay</span></div>
+            <div class="client-badge" aria-hidden="true"><i data-lucide="compass" class="icon-sm"></i><span>KaryaLogistik</span></div>
+            <div class="client-badge" aria-hidden="true"><i data-lucide="activity" class="icon-sm"></i><span>MedikaCloud</span></div>
+            <div class="client-badge" aria-hidden="true"><i data-lucide="box" class="icon-sm"></i><span>ArthaRetail</span></div>
+            <div class="client-badge" aria-hidden="true"><i data-lucide="cpu" class="icon-sm"></i><span>SinarTech AI</span></div>
+            <div class="client-badge" aria-hidden="true"><i data-lucide="globe" class="icon-sm"></i><span>EduVerve ID</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section class="section about" id="tentang">
+      <div class="container about__grid">
+        <div class="about__media reveal">
+          <div class="about__img-main">
+            <img
+              src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1000&q=80"
+              alt="Diskusi strategi produk digital di ruang kerja Codart Solutions"
+              loading="lazy"
+            />
+          </div>
+          <div class="about__card-accent">
+            <span class="about__card-year">Est. 2020</span>
+            <p>Partner teknologi jangka panjang untuk transformasi digital bisnis di Indonesia &amp; Asia Tenggara.</p>
+          </div>
+        </div>
+
+        <div class="about__content reveal">
+          <span class="section-tag">Tentang Codart Solutions</span>
+          <h2 class="section-title">Memadukan Seni Desain dan Presisi Rekayasa Perangkat Lunak</h2>
+          <p class="section-desc">
+            Nama <strong>Codart</strong> lahir dari perpaduan <em>Code</em> dan <em>Art</em>. Kami percaya perangkat lunak terbaik bukan hanya bekerja tanpa cela di balik layar, tetapi juga terasa intuitif, estetik, dan mendorong pertumbuhan bisnis secara nyata.
+          </p>
+
+          <div class="pillars">
+            <div class="pillar">
+              <div class="pillar__icon">
+                <i data-lucide="code-2" class="icon-md"></i>
+              </div>
+              <div>
+                <h3 class="pillar__title">Clean &amp; Scalable Codebase</h3>
+                <p class="pillar__desc">Arsitektur modular, terdokumentasi rapi, dan siap berkembang seiring pertumbuhan jutaan pengguna.</p>
+              </div>
+            </div>
+
+            <div class="pillar">
+              <div class="pillar__icon">
+                <i data-lucide="figma" class="icon-md"></i>
+              </div>
+              <div>
+                <h3 class="pillar__title">Desain Berpusat pada Pengguna</h3>
+                <p class="pillar__desc">Setiap alur antarmuka dirancang berbasis riset agar konversi meningkat dan kurva belajar tetap minimal.</p>
+              </div>
+            </div>
+
+            <div class="pillar">
+              <div class="pillar__icon">
+                <i data-lucide="rocket" class="icon-md"></i>
+              </div>
+              <div>
+                <h3 class="pillar__title">Transparan &amp; Tepat Waktu</h3>
+                <p class="pillar__desc">Pelaporan sprint mingguan, demo rutin, dan komunikasi langsung dengan tim engineer kami.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES SECTION ================= -->
+    <section class="section section--tinted services" id="layanan">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="section-tag">Layanan Utama</span>
+          <h2 class="section-title">Solusi Digital End-to-End untuk Kebutuhan Bisnis Anda</h2>
+          <p class="section-desc">
+            Dari validasi ide hingga implementasi skala enterprise, kami menyediakan layanan pengembangan yang disesuaikan dengan target bisnis Anda.
+          </p>
+        </div>
+
+        <div class="services__grid">
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <i data-lucide="globe" class="icon-md"></i>
+            </div>
+            <h3 class="service-card__title">Web Application Development</h3>
+            <p class="service-card__desc">
+              Pengembangan platform web modern, SaaS, portal pelanggan, dan company profile berkinerja tinggi dengan SEO optimal.
+            </p>
+            <ul class="service-card__tags">
+              <li>React / Next.js</li>
+              <li>Node.js</li>
+              <li>REST &amp; GraphQL</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <i data-lucide="smartphone" class="icon-md"></i>
+            </div>
+            <h3 class="service-card__title">Mobile App Development</h3>
+            <p class="service-card__desc">
+              Aplikasi iOS dan Android yang responsif, aman, dan mulus digunakan baik dengan pendekatan cross-platform maupun native.
+            </p>
+            <ul class="service-card__tags">
+              <li>Flutter</li>
+              <li>React Native</li>
+              <li>iOS &amp; Android</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <i data-lucide="pen-tool" class="icon-md"></i>
+            </div>
+            <h3 class="service-card__title">UI/UX Design &amp; Prototyping</h3>
+            <p class="service-card__desc">
+              Riset pengguna, wireframe, design system yang konsisten, hingga prototipe interaktif untuk memastikan pengalaman produk terbaik.
+            </p>
+            <ul class="service-card__tags">
+              <li>Figma</li>
+              <li>Design System</li>
+              <li>Usability Testing</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <i data-lucide="building-2" class="icon-md"></i>
+            </div>
+            <h3 class="service-card__title">Enterprise System &amp; ERP</h3>
+            <p class="service-card__desc">
+              Sistem internal kustom seperti ERP, CRM, manajemen inventaris, dan otomatisasi operasional yang terintegrasi penuh.
+            </p>
+            <ul class="service-card__tags">
+              <li>Custom ERP</li>
+              <li>API Integration</li>
+              <li>Role Security</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <i data-lucide="cloud" class="icon-md"></i>
+            </div>
+            <h3 class="service-card__title">Cloud &amp; DevOps Engineering</h3>
+            <p class="service-card__desc">
+              Migrasi cloud, otomasi CI/CD pipeline, containerization, dan monitoring infrastruktur agar aplikasi selalu stabil 24/7.
+            </p>
+            <ul class="service-card__tags">
+              <li>AWS &amp; GCP</li>
+              <li>Docker / K8s</li>
+              <li>CI/CD</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <i data-lucide="users" class="icon-md"></i>
+            </div>
+            <h3 class="service-card__title">Dedicated Tech Team</h3>
+            <p class="service-card__desc">
+              Perluas kapasitas tim IT Anda dengan software engineer, QA, dan UI/UX designer berpengalaman yang siap bekerja dalam ritme tim Anda.
+            </p>
+            <ul class="service-card__tags">
+              <li>Staff Augmentation</li>
+              <li>Agile Squad</li>
+              <li>SLA Support</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PORTFOLIO SECTION (HIDDEN) ================= -->
+    <section class="section portfolio is-hidden" id="portofolio" hidden>
+      <div class="container">
+        <div class="portfolio__top reveal">
+          <div>
+            <span class="section-tag">Portofolio Pilihan</span>
+            <h2 class="section-title">Karya yang Mendorong Pertumbuhan Nyata</h2>
+          </div>
+
+          <!-- Filter Tabs -->
+          <div class="filter-tabs" role="tablist" aria-label="Filter kategori portofolio">
+            <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">Semua</button>
+            <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web App</button>
+            <button class="filter-btn" data-filter="mobile" role="tab" aria-selected="false">Mobile App</button>
+            <button class="filter-btn" data-filter="uiux" role="tab" aria-selected="false">UI/UX</button>
+            <button class="filter-btn" data-filter="enterprise" role="tab" aria-selected="false">Enterprise</button>
+          </div>
+        </div>
+
+        <div class="portfolio__grid" id="portfolioGrid">
+          <!-- Cards rendered & interactive via JS data or semantic HTML with data attributes -->
+          <article class="project-card reveal" data-category="web" data-project-id="nusantarapay">
+            <div class="project-card__media">
+              <img
+                src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80"
+                alt="Dashboard analitik finansial NusantaraPay"
+                loading="lazy"
+              />
+              <span class="project-card__badge">Web App</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">NusantaraPay Merchant Dashboard</h3>
+              <p class="project-card__desc">Platform pembayaran &amp; analitik real-time untuk 12.000+ merchant UMKM di Indonesia.</p>
+              <div class="project-card__footer">
+                <span class="project-card__metric">+64% Kecepatan Settlement</span>
+                <button class="project-card__link" data-open-project="nusantarapay">
+                  Detail <i data-lucide="arrow-up-right" class="icon-xs"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="mobile" data-project-id="medikacloud">
+            <div class="project-card__media">
+              <img
+                src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=900&q=80"
+                alt="Aplikasi mobile telemedicine MedikaCloud"
+                loading="lazy"
+              />
+              <span class="project-card__badge">Mobile App</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">MedikaCloud Telemedicine App</h3>
+              <p class="project-card__desc">Aplikasi konsultasi dokter, rekam medis digital, dan tebus resep terintegrasi apotek.</p>
+              <div class="project-card__footer">
+                <span class="project-card__metric">4.9★ Rating App Store</span>
+                <button class="project-card__link" data-open-project="medikacloud">
+                  Detail <i data-lucide="arrow-up-right" class="icon-xs"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="enterprise" data-project-id="karyalogistik">
+            <div class="project-card__media">
+              <img
+                src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80"
+                alt="Sistem ERP dan tracking armada KaryaLogistik"
+                loading="lazy"
+              />
+              <span class="project-card__badge">Enterprise</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">KaryaLogistik Fleet &amp; Warehouse ERP</h3>
+              <p class="project-card__desc">Sistem pelacakan armada GPS, manajemen gudang multi-cabang, dan penagihan otomatis.</p>
+              <div class="project-card__footer">
+                <span class="project-card__metric">-38% Biaya Operasional</span>
+                <button class="project-card__link" data-open-project="karyalogistik">
+                  Detail <i data-lucide="arrow-up-right" class="icon-xs"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="uiux" data-project-id="eduverve">
+            <div class="project-card__media">
+              <img
+                src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&fit=crop&w=900&q=80"
+                alt="Redesign UI/UX platform LMS EduVerve"
+                loading="lazy"
+              />
+              <span class="project-card__badge">UI/UX</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">EduVerve Learning Platform Redesign</h3>
+              <p class="project-card__desc">Perancangan ulang UI/UX dan design system komprehensif untuk platform edutech nasional.</p>
+              <div class="project-card__footer">
+                <span class="project-card__metric">+52% Retensi Siswa</span>
+                <button class="project-card__link" data-open-project="eduverve">
+                  Detail <i data-lucide="arrow-up-right" class="icon-xs"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="web" data-project-id="artharetail">
+            <div class="project-card__media">
+              <img
+                src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80"
+                alt="Platform e-commerce omnichannel ArthaRetail"
+                loading="lazy"
+              />
+              <span class="project-card__badge">Web App</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">ArthaRetail Omnichannel Commerce</h3>
+              <p class="project-card__desc">E-commerce headless terhubung langsung dengan 45 gerai ritel fisik dan loyalty program.</p>
+              <div class="project-card__footer">
+                <span class="project-card__metric">3.2x Konversi Checkout</span>
+                <button class="project-card__link" data-open-project="artharetail">
+                  Detail <i data-lucide="arrow-up-right" class="icon-xs"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="mobile" data-project-id="sinartech">
+            <div class="project-card__media">
+              <img
+                src="https://images.unsplash.com/photo-1555774698-0b77e0d5fac6?auto=format&fit=crop&w=900&q=80"
+                alt="Aplikasi smart energy monitoring SinarTech"
+                loading="lazy"
+              />
+              <span class="project-card__badge">Mobile App</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">SinarTech Smart Energy IoT</h3>
+              <p class="project-card__desc">Aplikasi pemantauan konsumsi energi panel surya dan kontrol perangkat IoT real-time.</p>
+              <div class="project-card__footer">
+                <span class="project-card__metric">50K+ Perangkat Aktif</span>
+                <button class="project-card__link" data-open-project="sinartech">
+                  Detail <i data-lucide="arrow-up-right" class="icon-xs"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROCESS SECTION (DARK BAND) ================= -->
+    <section class="section section--dark process" id="proses">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="section-tag section-tag--dark">Metodologi Kerja</span>
+          <h2 class="section-title section-title--light">Proses Terstruktur dari Ide hingga Peluncuran</h2>
+          <p class="section-desc section-desc--light">
+            Kami menerapkan alur kerja Agile yang kolaboratif untuk meminimalkan risiko dan memastikan setiap fitur memberikan nilai bisnis maksimal.
+          </p>
+        </div>
+
+        <div class="process__grid">
+          <div class="process-step reveal">
+            <span class="process-step__num">01</span>
+            <h3 class="process-step__title">Discovery &amp; Strategy</h3>
+            <p class="process-step__desc">Pemetaan tujuan bisnis, riset pengguna, ruang lingkup fitur, serta estimasi jadwal dan arsitektur teknis.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="process-step__num">02</span>
+            <h3 class="process-step__title">UI/UX &amp; Architecture</h3>
+            <p class="process-step__desc">Pembuatan wireframe, prototipe interaktif high-fidelity, serta perancangan database dan API blueprint.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="process-step__num">03</span>
+            <h3 class="process-step__title">Agile Build &amp; QA</h3>
+            <p class="process-step__desc">Pengembangan iteratif per sprint 2 mingguan lengkap dengan automated testing, security audit, dan demo rutin.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="process-step__num">04</span>
+            <h3 class="process-step__title">Launch &amp; Scale</h3>
+            <p class="process-step__desc">Deployment mulus ke cloud production, monitoring performa, pelatihan tim internal, serta dukungan pemeliharaan.</p>
+          </div>
+        </div>
+
+        <!-- Tech Stack Strip -->
+        <div class="tech-stack reveal">
+          <p class="tech-stack__title">Teknologi Andalan Kami</p>
+          <div class="tech-stack__pills">
+            <span>JavaScript / TypeScript</span>
+            <span>React &amp; Next.js</span>
+            <span>Vue.js</span>
+            <span>Flutter</span>
+            <span>Node.js</span>
+            <span>Go (Golang)</span>
+            <span>Python</span>
+            <span>PostgreSQL</span>
+            <span>Docker &amp; Kubernetes</span>
+            <span>AWS / Google Cloud</span>
+            <span>Figma</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TEAM SECTION (HIDDEN) ================= -->
+    <section class="section team is-hidden" id="tim" hidden>
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="section-tag">Tim Inti</span>
+          <h2 class="section-title">Di Balik Setiap Baris Kode &amp; Piksel</h2>
+          <p class="section-desc">
+            Didukung oleh praktisi teknologi, desainer produk, dan manajer proyek yang berdedikasi tinggi.
+          </p>
+        </div>
+
+        <div class="team__grid">
+          <article class="team-card reveal">
+            <div class="team-card__photo">
+              <img
+                src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80"
+                alt="Raka Pratama - Chief Executive Officer"
+                loading="lazy"
+              />
+            </div>
+            <h3 class="team-card__name">Raka Pratama</h3>
+            <p class="team-card__role">Founder &amp; CEO</p>
+            <p class="team-card__bio">10+ tahun memimpin transformasi produk digital dan strategi bisnis teknologi.</p>
+          </article>
+
+          <article class="team-card reveal">
+            <div class="team-card__photo">
+              <img
+                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80"
+                alt="Nadia Kusuma - Head of Product Design"
+                loading="lazy"
+              />
+            </div>
+            <h3 class="team-card__name">Nadia Kusuma</h3>
+            <p class="team-card__role">Head of Product Design</p>
+            <p class="team-card__bio">Spesialis design system dan pengalaman pengguna untuk aplikasi fintech &amp; SaaS.</p>
+          </article>
+
+          <article class="team-card reveal">
+            <div class="team-card__photo">
+              <img
+                src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=80"
+                alt="Dimas Saputra - Chief Technology Officer"
+                loading="lazy"
+              />
+            </div>
+            <h3 class="team-card__name">Dimas Saputra</h3>
+            <p class="team-card__role">Co-Founder &amp; CTO</p>
+            <p class="team-card__bio">Arsitek sistem terdistribusi, cloud-native engineering, dan keamanan aplikasi.</p>
+          </article>
+
+          <article class="team-card reveal">
+            <div class="team-card__photo">
+              <img
+                src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=600&q=80"
+                alt="Sinta Maharani - Lead Project Manager"
+                loading="lazy"
+              />
+            </div>
+            <h3 class="team-card__name">Sinta Maharani</h3>
+            <p class="team-card__role">Lead Project Manager</p>
+            <p class="team-card__bio">Memastikan eksekusi agile sprint berjalan transparan, terukur, dan tepat jadwal.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS SECTION (HIDDEN) ================= -->
+    <section class="section section--tinted testimonials is-hidden" id="testimoni" hidden>
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="section-tag">Testimoni Klien</span>
+          <h2 class="section-title">Apa Kata Mitra yang Tumbuh Bersama Kami</h2>
+        </div>
+
+        <div class="testimonial-slider reveal" id="testimonialSlider">
+          <div class="testimonial-track" id="testimonialTrack">
+            <article class="testimonial-card is-active">
+              <div class="testimonial-card__stars" aria-label="Rating 5 dari 5">
+                <i data-lucide="star" class="icon-xs star-filled"></i>
+                <i data-lucide="star" class="icon-xs star-filled"></i>
+                <i data-lucide="star" class="icon-xs star-filled"></i>
+                <i data-lucide="star" class="icon-xs star-filled"></i>
+                <i data-lucide="star" class="icon-xs star-filled"></i>
+              </div>
+              <blockquote class="testimonial-card__quote">
+                “Codart Solutions bukan sekadar vendor, melainkan partner strategis kami. Dashboard merchant yang mereka bangun mampu menangani lonjakan transaksi 4x lipat saat kampanye nasional tanpa downtime sedikit pun.”
+              </blockquote>
+              <div class="testimonial-card__author">
+                <img
+                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=160&q=80"
+                  alt="Budi Santoso"
+                  loading="lazy"
+                />
+                <div>
+                  <p class="testimonial-card__name">Budi Santoso</p>
+                  <p class="testimonial-card__role">VP of Engineering, NusantaraPay</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-card__stars" aria-label="Rating 5 dari 5">
+                <i data-lucide="star" class="icon-xs star-filled"></i>
+                <i data-lucide="star" class="icon-xs star-filled"></i>
+                <i data-lucide="star" class="icon-xs star-filled"></i>
+                <i data-lucide="star" class="icon-xs star-filled"></i>
+                <i data-lucide="star" class="icon-xs star-filled"></i>
+              </div>
+              <blockquote class="testimonial-card__quote">
+                “Proses desain dan development bersama Codart sangat terstruktur. Setiap dua minggu kami melihat progres nyata dan aplikasi telemedicine kami berhasil meluncur 3 minggu lebih cepat dari target awal.”
+              </blockquote>
+              <div class="testimonial-card__author">
+                <img
+                  src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=160&q=80"
+                  alt="dr. Clarissa Wijaya"
+                  loading="lazy"
+                />
+                <div>
+                  <p class="testimonial-card__name">dr. Clarissa Wijaya</p>
+                  <p class="testimonial-card__role">Chief Product Officer, MedikaCloud</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-card__stars" aria-label="Rating 5 dari 5">
+                <i data-lucide="star" class="icon-xs star-filled"></i>
+                <i data-lucide="star" class="icon-xs star-filled"></i>
+                <i data-lucide="star" class="icon-xs star-filled"></i>
+                <i data-lucide="star" class="icon-xs star-filled"></i>
+                <i data-lucide="star" class="icon-xs star-filled"></i>
+              </div>
+              <blockquote class="testimonial-card__quote">
+                “Sistem ERP gudang dan armada yang dikembangkan Codart Solutions memangkas proses rekap manual kami dari 3 hari menjadi hitungan menit. Kualitas dokumentasi dan support pasca-rilisnya sangat memuaskan.”
+              </blockquote>
+              <div class="testimonial-card__author">
+                <img
+                  src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=80"
+                  alt="Hendra Gunawan"
+                  loading="lazy"
+                />
+                <div>
+                  <p class="testimonial-card__name">Hendra Gunawan</p>
+                  <p class="testimonial-card__role">Operations Director, KaryaLogistik</p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="slider-controls">
+            <button class="slider-btn" id="prevTestimonial" aria-label="Testimoni sebelumnya">
+              <i data-lucide="arrow-left" class="icon-sm"></i>
+            </button>
+            <div class="slider-dots" id="testimonialDots" role="tablist" aria-label="Pilih testimoni">
+              <button class="slider-dot is-active" data-slide="0" aria-label="Testimoni 1"></button>
+              <button class="slider-dot" data-slide="1" aria-label="Testimoni 2"></button>
+              <button class="slider-dot" data-slide="2" aria-label="Testimoni 3"></button>
+            </div>
+            <button class="slider-btn" id="nextTestimonial" aria-label="Testimoni berikutnya">
+              <i data-lucide="arrow-right" class="icon-sm"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ SECTION ================= -->
+    <section class="section faq" id="faq">
+      <div class="container faq__container">
+        <div class="section-header section-header--center reveal">
+          <span class="section-tag">FAQ</span>
+          <h2 class="section-title">Pertanyaan yang Sering Diajukan</h2>
+        </div>
+
+        <div class="accordion reveal">
+          <div class="accordion__item is-open">
+            <button class="accordion__trigger" aria-expanded="true">
+              <span>Berapa lama estimasi waktu pengerjaan sebuah proyek?</span>
+              <i data-lucide="chevron-down" class="icon-sm accordion__icon"></i>
+            </button>
+            <div class="accordion__panel">
+              <p>Company profile dan landing page biasanya selesai dalam 2–4 minggu. Aplikasi web atau mobile MVP membutuhkan 6–12 minggu, sedangkan sistem enterprise kustom disesuaikan berdasarkan kompleksitas modul dan integrasi.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              <span>Bagaimana model kerja sama dan pembayarannya?</span>
+              <i data-lucide="chevron-down" class="icon-sm accordion__icon"></i>
+            </button>
+            <div class="accordion__panel">
+              <p>Kami menyediakan dua model fleksibel: <strong>Fixed Scope (Project-Based)</strong> dengan pembayaran bertahap per milestone, serta <strong>Dedicated Team (Monthly Retainer)</strong> untuk pengembangan produk berkelanjutan.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              <span>Apakah source code dan hak kekayaan intelektual menjadi milik klien?</span>
+              <i data-lucide="chevron-down" class="icon-sm accordion__icon"></i>
+            </button>
+            <div class="accordion__panel">
+              <p>Ya, 100%. Setelah proyek selesai, seluruh source code, aset desain, dokumentasi teknis, dan hak kekayaan intelektual (HAKI) diserahkan penuh kepada klien, dilindungi oleh perjanjian NDA sejak awal.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              <span>Apakah Codart Solutions menyediakan layanan maintenance setelah rilis?</span>
+              <i data-lucide="chevron-down" class="icon-sm accordion__icon"></i>
+            </button>
+            <div class="accordion__panel">
+              <p>Tentu. Setiap proyek mendapatkan masa garansi bug-fixing gratis selama 60 hari pasca-peluncuran, serta opsi paket SLA maintenance untuk pembaruan keamanan, monitoring server, dan pengembangan fitur lanjutan.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT / CTA SECTION ================= -->
+    <section class="section contact" id="kontak">
+      <div class="container">
+        <div class="contact__wrapper reveal">
+          <div class="contact__info">
+            <span class="section-tag section-tag--dark">Diskusikan Proyek Anda</span>
+            <h2 class="contact__title">Siap Mewujudkan Produk Digital Berikutnya?</h2>
+            <p class="contact__desc">
+              Ceritakan tantangan atau ide Anda. Tim konsultan teknis kami akan merespons dalam maksimal 1x24 jam kerja dengan rekomendasi solusi dan estimasi awal.
+            </p>
+
+            <div class="contact__details">
+              <a href="mailto:hello@codartsolutions.com" class="contact-item">
+                <span class="contact-item__icon"><i data-lucide="mail" class="icon-sm"></i></span>
+                <div>
+                  <span class="contact-item__label">Email Bisnis</span>
+                  <span class="contact-item__value">hello@codartsolutions.com</span>
+                </div>
+              </a>
+
+              <a href="tel:+6287869155465" class="contact-item">
+                <span class="contact-item__icon"><i data-lucide="phone" class="icon-sm"></i></span>
+                <div>
+                  <span class="contact-item__label">Telepon / WhatsApp</span>
+                  <span class="contact-item__value">+62 878 6915 5465</span>
+                </div>
+              </a>
+
+              <div class="contact-item">
+                <span class="contact-item__icon"><i data-lucide="map-pin" class="icon-sm"></i></span>
+                <div>
+                  <span class="contact-item__label">Alamat</span>
+                  <span class="contact-item__value">Jalan Ampel Suci No. 2, Desa Pengastulan, Kecamatan Seririt, Kabupaten Buleleng, Bali</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact__form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Nama Lengkap *</label>
+                <input type="text" id="name" name="name" placeholder="Contoh: Andi Wijaya" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Perusahaan *</label>
+                <input type="email" id="email" name="email" placeholder="andi@perusahaan.com" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="company">Nama Perusahaan / Organisasi</label>
+              <input type="text" id="company" name="company" placeholder="PT Contoh Inovasi Nusantara" />
+            </div>
+
+            <div class="form-group">
+              <label>Layanan yang Dibutuhkan *</label>
+              <div class="service-pills" id="servicePills">
+                <button type="button" class="pill-choice is-selected" data-value="Web Development">Web App</button>
+                <button type="button" class="pill-choice" data-value="Mobile App">Mobile App</button>
+                <button type="button" class="pill-choice" data-value="UI/UX Design">UI/UX Design</button>
+                <button type="button" class="pill-choice" data-value="Enterprise ERP">Enterprise / ERP</button>
+                <button type="button" class="pill-choice" data-value="Dedicated Team">Dedicated Team</button>
+              </div>
+              <input type="hidden" id="selectedService" name="service" value="Web Development" />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Ceritakan Kebutuhan Proyek Anda *</label>
+              <textarea id="message" name="message" rows="4" placeholder="Jelaskan secara singkat tujuan produk, target waktu, atau fitur utama yang diinginkan..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--lg btn--full">
+              <span>Kirim Permintaan Konsultasi</span>
+              <i data-lucide="send" class="icon-sm"></i>
+            </button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#hero" class="brand brand--light">
+            <span class="brand__mark" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="32" height="32" rx="9" fill="url(#codart-grad-f)" />
+                <path d="M13.2 11L8.5 16L13.2 21" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M18.8 11L23.5 16L18.8 21" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M17.2 9.5L14.8 22.5" stroke="#93C5FD" stroke-width="2.2" stroke-linecap="round" />
+                <defs>
+                  <linearGradient id="codart-grad-f" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#2563EB" />
+                    <stop offset="1" stop-color="#4F46E5" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </span>
+            <span class="brand__text">Codart<span>Solutions</span></span>
+          </a>
+          <p class="footer__tagline">
+            Software house &amp; digital product studio yang mengubah ide kompleks menjadi produk digital yang elegan, aman, dan bertumbuh.
+          </p>
+          <div class="footer__socials is-hidden" hidden>
+            <a href="#kontak" aria-label="LinkedIn"><i data-lucide="linkedin" class="icon-sm"></i></a>
+            <a href="#kontak" aria-label="GitHub"><i data-lucide="github" class="icon-sm"></i></a>
+            <a href="#kontak" aria-label="Instagram"><i data-lucide="instagram" class="icon-sm"></i></a>
+            <a href="#kontak" aria-label="Dribbble"><i data-lucide="dribbble" class="icon-sm"></i></a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h4>Perusahaan</h4>
+          <ul>
+            <li><a href="#tentang">Tentang Kami</a></li>
+            <li class="is-hidden" hidden><a href="#portofolio">Portofolio</a></li>
+            <li><a href="#proses">Cara Kerja</a></li>
+            <li class="is-hidden" hidden><a href="#tim">Tim Inti</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Layanan</h4>
+          <ul>
+            <li><a href="#layanan">Web App Development</a></li>
+            <li><a href="#layanan">Mobile App Development</a></li>
+            <li><a href="#layanan">UI/UX Product Design</a></li>
+            <li><a href="#layanan">Enterprise &amp; ERP</a></li>
+            <li><a href="#layanan">Cloud &amp; DevOps</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Kontak</h4>
+          <ul>
+            <li><a href="mailto:hello@codartsolutions.com">hello@codartsolutions.com</a></li>
+            <li><a href="tel:+6287869155465">+62 878 6915 5465</a></li>
+            <li>Jalan Ampel Suci No. 2, Desa Pengastulan, Kec. Seririt, Kab. Buleleng, Bali</li>
+            <li>Senin – Jumat, 09.00 – 18.00 WITA</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; <span id="currentYear">2026</span> PT Codart Solutions. Seluruh hak cipta dilindungi.</p>
+        <div class="footer__legal">
+          <a href="#faq">Kebijakan Privasi</a>
+          <a href="#faq">Syarat &amp; Ketentuan</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= PROJECT DETAIL MODAL ================= -->
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog">
+      <button class="modal__close" data-close-modal aria-label="Tutup detail proyek">
+        <i data-lucide="x" class="icon-md"></i>
+      </button>
+      <div class="modal__media">
+        <img id="modalImage" src="" alt="" />
+      </div>
+      <div class="modal__content">
+        <span class="modal__category" id="modalCategory"></span>
+        <h3 class="modal__title" id="modalTitle"></h3>
+        <p class="modal__client" id="modalClient"></p>
+        <div class="modal__grid">
+          <div>
+            <h4>Tantangan</h4>
+            <p id="modalChallenge"></p>
+          </div>
+          <div>
+            <h4>Solusi Kami</h4>
+            <p id="modalSolution"></p>
+          </div>
+        </div>
+        <div class="modal__meta">
+          <div>
+            <h4>Dampak Utama</h4>
+            <p class="modal__impact" id="modalImpact"></p>
+          </div>
+          <div>
+            <h4>Tech Stack</h4>
+            <div class="modal__tags" id="modalStack"></div>
+          </div>
+        </div>
+        <div class="modal__actions">
+          <a href="#kontak" class="btn btn--primary" data-close-modal>Diskusikan Proyek Serupa</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas">
+    <i data-lucide="arrow-up" class="icon-sm"></i>
+  </button>
+
+  <!-- Vanilla JS -->
+  <script src="script.js"></script>
+</body>
+</html>
