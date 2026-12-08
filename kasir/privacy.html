@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Kebijakan Privasi, Syarat Ketentuan & Data Safety untuk aplikasi Kasir - Toko & Warung oleh PT CODART SOLUSI DIGITAL."
+    />
+    <title>
+      Kebijakan Privasi, Syarat Ketentuan &amp; Data Safety — Kasir - Toko &amp;
+      Warung
+    </title>
+
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Shared Company Stylesheet -->
+    <link rel="stylesheet" href="../styles.css" />
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+
+    <style>
+      /* ================= LEGAL PAGE STYLES ================= */
+      .legal-hero {
+        padding: 132px 0 56px;
+        background: linear-gradient(
+          180deg,
+          var(--bg-tinted) 0%,
+          var(--bg) 100%
+        );
+        border-bottom: 1px solid var(--border);
+      }
+
+      .legal-hero__inner {
+        max-width: 860px;
+        margin-inline: auto;
+      }
+
+      .legal-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 6px 14px;
+        border-radius: var(--radius-full);
+        background-color: var(--primary-soft);
+        color: var(--primary);
+        font-size: 0.8125rem;
+        font-weight: 600;
+        margin-bottom: 20px;
+      }
+
+      .legal-hero h1 {
+        font-size: clamp(1.85rem, 3.6vw, 2.75rem);
+        color: var(--text-main);
+        margin-bottom: 16px;
+      }
+
+      .legal-meta {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 24px;
+        color: var(--text-subtle);
+        font-size: 0.9rem;
+        margin-bottom: 28px;
+      }
+
+      .legal-meta__item {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+      }
+
+      .legal-callout {
+        display: flex;
+        align-items: flex-start;
+        gap: 14px;
+        padding: 18px 20px;
+        background-color: var(--primary-soft);
+        border: 1px solid rgba(37, 99, 235, 0.2);
+        border-left: 4px solid var(--primary);
+        border-radius: var(--radius-md);
+        color: var(--text-main);
+        font-size: 0.95rem;
+        line-height: 1.6;
+      }
+
+      .legal-callout__icon {
+        color: var(--primary);
+        margin-top: 2px;
+        flex-shrink: 0;
+      }
+
+      .legal-toc {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 28px;
+      }
+
+      .legal-toc__link {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 9px 16px;
+        border-radius: var(--radius-full);
+        background-color: var(--surface);
+        border: 1px solid var(--border);
+        font-size: 0.875rem;
+        font-weight: 500;
+        color: var(--text-muted);
+        transition: all 0.2s var(--ease);
+      }
+
+      .legal-toc__link:hover {
+        border-color: var(--primary);
+        color: var(--primary);
+        background-color: var(--primary-soft);
+      }
+
+      .legal-main {
+        padding: 56px 0 96px;
+      }
+
+      .legal-stack {
+        max-width: 860px;
+        margin-inline: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 28px;
+      }
+
+      .legal-card {
+        background-color: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-lg);
+        padding: 36px;
+        box-shadow: var(--shadow-sm);
+      }
+
+      .legal-card__header {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        padding-bottom: 20px;
+        margin-bottom: 24px;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .legal-card__icon {
+        width: 44px;
+        height: 44px;
+        border-radius: var(--radius-md);
+        background-color: var(--primary-soft);
+        color: var(--primary);
+        display: grid;
+        place-items: center;
+        flex-shrink: 0;
+      }
+
+      .legal-card__icon--emerald {
+        background-color: rgba(16, 185, 129, 0.12);
+        color: #059669;
+      }
+
+      .legal-card__icon--amber {
+        background-color: rgba(245, 158, 11, 0.14);
+        color: #d97706;
+      }
+
+      .legal-card h2 {
+        font-size: clamp(1.25rem, 2.2vw, 1.55rem);
+        color: var(--text-main);
+      }
+
+      .legal-list {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+
+      .legal-list li {
+        position: relative;
+        padding-left: 26px;
+        color: var(--text-muted);
+        font-size: 0.975rem;
+        line-height: 1.7;
+      }
+
+      .legal-list li::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 10px;
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background-color: var(--primary);
+      }
+
+      .legal-list strong {
+        color: var(--text-main);
+        font-weight: 600;
+      }
+
+      .legal-list code {
+        font-family:
+          ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 0.875em;
+        padding: 2px 7px;
+        border-radius: 6px;
+        background-color: var(--bg-tinted);
+        border: 1px solid var(--border);
+        color: var(--indigo);
+      }
+
+      .legal-contact {
+        background-color: var(--bg-tinted);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-lg);
+        padding: 28px 36px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+      }
+
+      .legal-contact h3 {
+        font-size: 1.1rem;
+        color: var(--text-main);
+        margin-bottom: 4px;
+      }
+
+      .legal-contact p {
+        font-size: 0.925rem;
+        color: var(--text-muted);
+      }
+
+      .legal-footer {
+        background-color: var(--bg-dark);
+        color: var(--text-light-muted);
+        padding: 36px 0;
+        border-top: 1px solid var(--border-dark);
+      }
+
+      .legal-footer__inner {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        font-size: 0.9rem;
+      }
+
+      .legal-footer a {
+        color: var(--text-light);
+        transition: opacity 0.2s ease;
+      }
+
+      .legal-footer a:hover {
+        opacity: 0.8;
+      }
+
+      @media (max-width: 640px) {
+        .legal-hero {
+          padding: 112px 0 40px;
+        }
+
+        .legal-card {
+          padding: 24px 20px;
+        }
+
+        .legal-contact {
+          padding: 24px 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar scrolled" id="navbar">
+      <div class="container navbar__inner">
+        <a
+          href="../index.html"
+          class="brand"
+          aria-label="Codart Solutions Home"
+        >
+          <span class="brand__mark" aria-hidden="true">
+            <svg
+              width="28"
+              height="28"
+              viewBox="0 0 32 32"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <rect width="32" height="32" rx="9" fill="url(#codart-grad)" />
+              <path
+                d="M13.2 11L8.5 16L13.2 21"
+                stroke="white"
+                stroke-width="2.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M18.8 11L23.5 16L18.8 21"
+                stroke="white"
+                stroke-width="2.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M17.2 9.5L14.8 22.5"
+                stroke="#93C5FD"
+                stroke-width="2.2"
+                stroke-linecap="round"
+              />
+              <defs>
+                <linearGradient
+                  id="codart-grad"
+                  x1="0"
+                  y1="0"
+                  x2="32"
+                  y2="32"
+                  gradientUnits="userSpaceOnUse"
+                >
+                  <stop stop-color="#2563EB" />
+                  <stop offset="1" stop-color="#4F46E5" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </span>
+          <span class="brand__text">Codart<span>Solutions</span></span>
+        </a>
+
+        <nav class="nav-links" aria-label="Navigasi Dokumen">
+          <a href="#kebijakan-privasi" class="nav-link">Kebijakan Privasi</a>
+          <a href="#syarat-ketentuan" class="nav-link"
+            >Syarat &amp; Ketentuan</a
+          >
+          <a href="#data-safety" class="nav-link">Data Safety</a>
+        </nav>
+
+        <div class="navbar__actions">
+          <a href="../index.html" class="btn btn--primary btn--sm">
+            <i data-lucide="arrow-left" class="icon-sm"></i>
+            <span>Beranda</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <section class="legal-hero">
+      <div class="container">
+        <div class="legal-hero__inner">
+          <span class="legal-badge">
+            <i data-lucide="shield-check" class="icon-xs"></i>
+            Dokumen Legal &amp; Kepatuhan Aplikasi
+          </span>
+
+          <h1>
+            Kebijakan Privasi, Syarat Ketentuan &amp; Data Safety — Kasir - Toko
+            &amp; Warung
+          </h1>
+
+          <div class="legal-meta">
+            <span class="legal-meta__item">
+              <i data-lucide="smartphone" class="icon-xs"></i>
+              Aplikasi: Kasir - Toko &amp; Warung
+            </span>
+            <span class="legal-meta__item">
+              <i data-lucide="building-2" class="icon-xs"></i>
+              PT CODART SOLUSI DIGITAL
+            </span>
+          </div>
+
+          <blockquote class="legal-callout">
+            <i data-lucide="info" class="icon-sm legal-callout__icon"></i>
+            <p>
+              Dokumen ini merupakan draf siap-review untuk halaman legal dan
+              formulir Google Play Data Safety sebelum rilis publik.
+            </p>
+          </blockquote>
+
+          <div class="legal-toc" aria-label="Daftar Isi">
+            <a href="#kebijakan-privasi" class="legal-toc__link">
+              <i data-lucide="lock" class="icon-xs"></i>
+              1. Kebijakan Privasi Ringkas
+            </a>
+            <a href="#syarat-ketentuan" class="legal-toc__link">
+              <i data-lucide="file-text" class="icon-xs"></i>
+              2. Syarat &amp; Ketentuan Singkat
+            </a>
+            <a href="#data-safety" class="legal-toc__link">
+              <i data-lucide="database" class="icon-xs"></i>
+              3. Google Play Data Safety Disclosures
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <main class="legal-main">
+      <div class="container">
+        <div class="legal-stack">
+          <!-- Section 1 -->
+          <section class="legal-card" id="kebijakan-privasi">
+            <div class="legal-card__header">
+              <div class="legal-card__icon">
+                <i data-lucide="shield" class="icon-md"></i>
+              </div>
+              <h2>1. Kebijakan Privasi Ringkas</h2>
+            </div>
+
+            <ul class="legal-list">
+              <li>
+                <strong>Data yang dikumpulkan:</strong> Nama pengguna, email
+                akun, nomor telepon opsional, profil toko/cabang, data katalog
+                produk, stok, transaksi penjualan, pengeluaran, sesi kas, dan
+                pengenal instalasi perangkat (<code>device_id</code> UUID).
+              </li>
+              <li>
+                <strong>Izin Perangkat:</strong> Akses <strong>Kamera</strong>
+                hanya digunakan secara lokal untuk memindai barcode produk di
+                layar POS dan Form Produk; foto/video kamera tidak direkam atau
+                diunggah ke server.
+              </li>
+              <li>
+                <strong>Data yang TIDAK dikumpulkan:</strong> Nomor kartu
+                kredit/debit pelanggan, PIN perbankan, kontak ponsel, atau
+                lokasi GPS presisi.
+              </li>
+              <li>
+                <strong>Penyimpanan &amp; Keamanan:</strong> Data disimpan
+                secara lokal di SQLite perangkat (untuk mode offline) dan
+                disinkronkan melalui HTTPS terenkripsi ke server PostgreSQL
+                (Supabase) dengan isolasi multi-tenant (Row Level Security).
+                Token sesi disimpan di Android Keystore via
+                <code>expo-secure-store</code>.
+              </li>
+              <li>
+                <strong>Log &amp; Crash Reporting:</strong> Data sensitif
+                (password, token, nomor telepon, payload mentah transaksi)
+                disaring (<em>scrubbed</em>) sebelum dicatat.
+              </li>
+              <li>
+                <strong>Retensi &amp; Penghapusan Akun:</strong> Pengguna dapat
+                mengajukan penutupan &amp; penghapusan akun langsung dari menu
+                <strong>Pengaturan Toko -&gt; Hapus Akun &amp; Data</strong> di
+                dalam aplikasi (kepatuhan Google Play). Akses akun &amp;
+                perangkat segera dinonaktifkan dan data dijadwalkan untuk
+                penghapusan permanen dalam 30 hari sesuai ketentuan pembukuan
+                yang berlaku.
+              </li>
+            </ul>
+          </section>
+
+          <!-- Section 2 -->
+          <section class="legal-card" id="syarat-ketentuan">
+            <div class="legal-card__header">
+              <div class="legal-card__icon legal-card__icon--amber">
+                <i data-lucide="file-check-2" class="icon-md"></i>
+              </div>
+              <h2>2. Syarat &amp; Ketentuan Singkat</h2>
+            </div>
+
+            <ul class="legal-list">
+              <li>
+                Aplikasi menyediakan pencatatan kasir, persediaan sederhana,
+                pengeluaran, dan estimasi laba kotor/laba bersih sederhana
+                (<strong>bukan laporan akuntansi formal</strong>).
+              </li>
+              <li>
+                Untuk metode pembayaran transfer bank dan QRIS manual, pengguna
+                bertanggung jawab memverifikasi bukti pembayaran eksternal
+                sebelum mengonfirmasi transaksi.
+              </li>
+              <li>
+                Jika perangkat hilang atau aplikasi di-uninstall sebelum
+                transaksi offline tersinkronisasi ke server, data lokal yang
+                belum terkirim mungkin tidak dapat dipulihkan.
+              </li>
+            </ul>
+          </section>
+
+          <!-- Section 3 -->
+          <section class="legal-card" id="data-safety">
+            <div class="legal-card__header">
+              <div class="legal-card__icon legal-card__icon--emerald">
+                <i data-lucide="server-cog" class="icon-md"></i>
+              </div>
+              <h2>3. Google Play Data Safety Disclosures</h2>
+            </div>
+
+            <ul class="legal-list">
+              <li>
+                <strong>Personal info:</strong> Name, Email address, Phone
+                number (opsional) — untuk manajemen akun &amp; profil toko.
+              </li>
+              <li>
+                <strong>App activity / Business records:</strong> Data transaksi
+                &amp; inventori bisnis — disimpan untuk fungsionalitas inti
+                aplikasi &amp; sinkronisasi cloud.
+              </li>
+              <li>
+                <strong>Device or other IDs:</strong> Installation UUID — untuk
+                penegakan kebijakan 1 perangkat aktif per bisnis &amp;
+                pencegahan duplikasi sinkronisasi.
+              </li>
+              <li>
+                <strong>Data encryption:</strong> Data dienkripsi saat transit
+                (TLS/HTTPS).
+              </li>
+              <li>
+                <strong>Data shared with third parties:</strong> Tidak ada
+                penjualan data ke pihak ketiga; hanya diproses oleh penyedia
+                infrastruktur cloud (Supabase).
+              </li>
+            </ul>
+          </section>
+
+          <!-- Contact Box -->
+          <section class="legal-contact">
+            <div>
+              <h3>Pertanyaan Terkait Privasi atau Penghapusan Data?</h3>
+              <p>
+                Hubungi tim PT CODART SOLUSI DIGITAL melalui email resmi kami.
+              </p>
+            </div>
+            <a
+              href="mailto:office@codartsolutions.com"
+              class="btn btn--primary btn--sm"
+            >
+              <i data-lucide="mail" class="icon-sm"></i>
+              <span>office@codartsolutions.com</span>
+            </a>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="legal-footer">
+      <div class="container legal-footer__inner">
+        <p>
+          &copy; <span id="currentYear">2026</span> PT CODART SOLUSI DIGITAL.
+          Seluruh hak cipta dilindungi.
+        </p>
+        <a href="../index.html">Kembali ke Codart Solutions</a>
+      </div>
+    </footer>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        if (window.lucide) {
+          window.lucide.createIcons();
+        }
+        const yearEl = document.getElementById("currentYear");
+        if (yearEl) {
+          yearEl.textContent = new Date().getFullYear();
+        }
+      });
+    </script>
+  </body>
+</html>
