@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Layar Antrean TV — Booking Saja</title>
+    <style>
+      :root {
+        --bg: #0b1220;
+        --panel: #131f33;
+        --panel-border: #1e3150;
+        --primary: #1ba0e2;
+        --accent: #22c55e;
+        --text: #f8fafc;
+        --muted: #94a3b8;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        display: flex;
+        flex-direction: column;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 18px 28px;
+        background: var(--panel);
+        border-bottom: 1px solid var(--panel-border);
+        gap: 16px;
+        flex-wrap: wrap;
+      }
+      .brand { display: flex; align-items: center; gap: 14px; }
+      .brand img {
+        width: 48px; height: 48px; border-radius: 12px; object-fit: cover;
+        background: #fff; display: none;
+      }
+      .brand h1 { margin: 0; font-size: 1.5rem; }
+      .brand small { color: var(--muted); font-size: 0.9rem; }
+      .controls { display: flex; align-items: center; gap: 12px; }
+      .clock { font-size: 1.4rem; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--primary); }
+      button {
+        background: #1e293b; color: #fff; border: 1px solid var(--panel-border);
+        padding: 8px 14px; border-radius: 8px; cursor: pointer; font-weight: 600;
+      }
+      button:hover { background: #26354d; }
+      main {
+        flex: 1;
+        padding: 28px;
+        display: grid;
+        gap: 24px;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        align-content: start;
+      }
+      .lane {
+        background: var(--panel);
+        border: 1px solid var(--panel-border);
+        border-radius: 18px;
+        padding: 28px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+      .lane-name {
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: var(--muted);
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        margin-bottom: 12px;
+      }
+      .serving-label { font-size: 0.95rem; color: var(--accent); font-weight: 600; }
+      .serving-number {
+        font-size: 5.5rem;
+        font-weight: 800;
+        line-height: 1.05;
+        margin: 10px 0 18px;
+        color: #ffffff;
+        font-variant-numeric: tabular-nums;
+      }
+      .next-wrap {
+        width: 100%;
+        border-top: 1px solid var(--panel-border);
+        padding-top: 16px;
+      }
+      .next-title { font-size: 0.85rem; color: var(--muted); margin-bottom: 10px; }
+      .chips { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; }
+      .chip {
+        background: #1e293b;
+        border: 1px solid var(--panel-border);
+        padding: 6px 14px;
+        border-radius: 999px;
+        font-weight: 700;
+        font-size: 1.1rem;
+      }
+      .state-box {
+        grid-column: 1 / -1;
+        text-align: center;
+        padding: 64px 20px;
+        color: var(--muted);
+        font-size: 1.15rem;
+      }
+      .ticker {
+        background: #0f172a;
+        border-top: 1px solid var(--panel-border);
+        padding: 12px 28px;
+        font-size: 0.95rem;
+        color: #cbd5e1;
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <img id="tenantLogo" alt="Logo" />
+        <div>
+          <h1 id="tenantName">Layar Antrean</h1>
+          <small id="dateLabel">Memuat jadwal hari ini...</small>
+        </div>
+      </div>
+      <div class="controls">
+        <span class="clock" id="clock">--:--:--</span>
+        <button id="soundBtn" type="button">Suara: Mati</button>
+        <button id="fsBtn" type="button">Layar Penuh</button>
+      </div>
+    </header>
+
+    <main id="lanes">
+      <div class="state-box">Memuat data antrean...</div>
+    </main>
+
+    <div class="ticker">
+      <span id="announcement">Harap perhatikan nomor antrean Anda.</span>
+      <span>Powered by Booking Saja</span>
+    </div>
+
+    <script>
+      const SUPABASE_URL = "https://vponccqnmkzngczicmmc.supabase.co";
+      const SUPABASE_KEY = "sb_publishable_CDGR9CpnOTDXa43D-2Srqw_Bzl89Ocx";
+      const params = new URLSearchParams(window.location.search);
+      const slug = (params.get("slug") || "").trim();
+
+      let soundOn = false;
+      const lastCallMap = {};
+
+      function updateClock() {
+        const now = new Date();
+        document.getElementById("clock").textContent = now.toLocaleTimeString("id-ID", {
+          hour: "2-digit",
+          minute: "2-digit",
+          second: "2-digit",
+        });
+      }
+      updateClock();
+      setInterval(updateClock, 1000);
+
+      document.getElementById("soundBtn").addEventListener("click", (e) => {
+        soundOn = !soundOn;
+        e.target.textContent = soundOn ? "Suara: Aktif" : "Suara: Mati";
+      });
+
+      document.getElementById("fsBtn").addEventListener("click", () => {
+        if (!document.fullscreenElement) {
+          document.documentElement.requestFullscreen?.();
+        } else {
+          document.exitFullscreen?.();
+        }
+      });
+
+      function speakCall(laneName, num) {
+        if (!soundOn || !("speechSynthesis" in window)) return;
+        try {
+          window.speechSynthesis.cancel();
+          const u = new SpeechSynthesisUtterance(
+            `Nomor antrean ${num}, silakan menuju ${laneName}.`
+          );
+          u.lang = "id-ID";
+          window.speechSynthesis.speak(u);
+        } catch {}
+      }
+
+      async function loadQueue() {
+        const container = document.getElementById("lanes");
+        if (!slug) {
+          container.innerHTML =
+            '<div class="state-box">Parameter <code>?slug=nama-outlet</code> belum disertakan pada URL.</div>';
+          return;
+        }
+
+        try {
+          const res = await fetch(
+            `${SUPABASE_URL}/functions/v1/queue-display?slug=${encodeURIComponent(slug)}`,
+            { headers: { apikey: SUPABASE_KEY } }
+          );
+          const data = await res.json();
+          if (!res.ok) {
+            container.innerHTML = `<div class="state-box">${data.message || "Gagal memuat layar antrean."}</div>`;
+            return;
+          }
+
+          document.title = `Antrean ${data.tenantName} — Booking Saja`;
+          document.getElementById("tenantName").textContent = data.tenantName || "Layar Antrean";
+          document.getElementById("dateLabel").textContent = `Tanggal: ${data.date}`;
+          if (data.announcement) {
+            document.getElementById("announcement").textContent = data.announcement;
+          }
+          if (data.logo) {
+            const img = document.getElementById("tenantLogo");
+            img.src = data.logo;
+            img.style.display = "block";
+          }
+
+          const lanes = data.lanes || [];
+          if (lanes.length === 0) {
+            container.innerHTML =
+              '<div class="state-box">Belum ada antrean aktif untuk hari ini.</div>';
+            return;
+          }
+
+          container.innerHTML = lanes
+            .map((lane) => {
+              const prevTs = lastCallMap[lane.resourceName];
+              if (lane.lastCallAt && prevTs && lane.lastCallAt !== prevTs && lane.currentServing > 0) {
+                speakCall(lane.resourceName, lane.currentServing);
+              }
+              if (lane.lastCallAt) lastCallMap[lane.resourceName] = lane.lastCallAt;
+
+              const currentText = lane.currentServing > 0 ? `#${lane.currentServing}` : "-";
+              const nextHtml =
+                lane.nextNumbers && lane.nextNumbers.length > 0
+                  ? lane.nextNumbers.map((n) => `<span class="chip">#${n}</span>`).join("")
+                  : '<span style="color:#64748b">Tidak ada antrean menunggu</span>';
+
+              return `
+                <div class="lane">
+                  <div class="lane-name">${lane.resourceName}</div>
+                  <div class="serving-label">SEDANG DILAYANI</div>
+                  <div class="serving-number">${currentText}</div>
+                  <div class="next-wrap">
+                    <div class="next-title">ANTRIAN BERIKUTNYA (${lane.waitingCount} menunggu)</div>
+                    <div class="chips">${nextHtml}</div>
+                  </div>
+                </div>
+              `;
+            })
+            .join("");
+        } catch (err) {
+          container.innerHTML =
+            '<div class="state-box">Koneksi terganggu. Mencoba memuat ulang otomatis...</div>';
+        }
+      }
+
+      loadQueue();
+      setInterval(loadQueue, 5000);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kebijakan Privasi — Booking Saja</title>
+    <style>
+      :root {
+        --primary: #0b6fa4;
+        --primary-light: #1ba0e2;
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --text: #0f172a;
+        --muted: #475569;
+        --border: #e2e8f0;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.65;
+      }
+      header {
+        background: linear-gradient(135deg, var(--primary), var(--primary-light));
+        color: #ffffff;
+        padding: 32px 20px;
+        text-align: center;
+      }
+      header h1 { margin: 0 0 6px; font-size: 1.7rem; }
+      header p { margin: 0; opacity: 0.92; font-size: 0.95rem; }
+      main { max-width: 800px; margin: 24px auto; padding: 0 16px 48px; }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 24px;
+        margin-bottom: 18px;
+      }
+      h2 {
+        margin: 0 0 12px;
+        font-size: 1.15rem;
+        color: var(--primary);
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 8px;
+      }
+      ul { padding-left: 20px; margin: 8px 0 0; }
+      li { margin-bottom: 8px; }
+      p { margin: 0 0 12px; }
+      a { color: var(--primary); font-weight: 600; }
+      .meta { font-size: 0.85rem; color: var(--muted); margin-bottom: 16px; }
+      footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 16px; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Kebijakan Privasi</h1>
+      <p>Booking Saja — Platform Reservasi &amp; Antrean Online</p>
+    </header>
+    <main>
+      <p class="meta">Terakhir diperbarui: Desember 2026 &bull; Dikelola oleh PT CODART SOLUSI DIGITAL</p>
+
+      <div class="card">
+        <h2>1. Data yang Kami Kumpulkan</h2>
+        <ul>
+          <li><strong>Data Akun (Pemilik Usaha &amp; Staf):</strong> nama, username, alamat email, nomor telepon, foto profil, serta informasi outlet/rekening pencairan yang Anda masukkan.</li>
+          <li><strong>Data Tamu/Reservasi:</strong> nama tamu, email, nomor telepon, jadwal reservasi, data peserta/kursi, dan jawaban formulir tambahan sesuai kebutuhan Tenant.</li>
+          <li><strong>Data Transaksi:</strong> riwayat langganan (Google Play Billing / pembayaran online) dan pencatatan pencairan dana. Kami tidak menyimpan detail kartu kredit secara langsung.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>2. Penggunaan Data</h2>
+        <ul>
+          <li>Memproses reservasi, alokasi slot/kursi, nomor antrean, check-in, reschedule, dan pembatalan.</li>
+          <li>Mengirimkan email transaksional (konfirmasi booking, kode OTP, verifikasi email, reset kata sandi, undangan staf, dan pengingat jadwal).</li>
+          <li>Menjaga keamanan sistem, mencegah penyalahgunaan, serta mengelola langganan dan pencairan dana.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>3. Penyimpanan &amp; Keamanan Data</h2>
+        <p>
+          Data disimpan secara aman pada infrastruktur cloud <strong>Supabase</strong> dengan enkripsi
+          transmisi (HTTPS/TLS) dan kontrol akses berbasis baris (Row Level Security) untuk memastikan
+          isolasi data antar Tenant.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>4. Pembagian Data kepada Pihak Ketiga</h2>
+        <p>
+          Kami tidak menjual data pribadi Anda. Data reservasi tamu hanya dibagikan kepada Tenant
+          tujuan pemesanan. Integrasi pihak ketiga terbatas pada layanan autentikasi (Google Sign-In),
+          pembayaran (Google Play Billing / gateway pembayaran), dan pengiriman email transaksional.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>5. Hak Pengguna &amp; Penghapusan Akun</h2>
+        <p>
+          Anda dapat memperbarui profil atau mengajukan penghapusan akun langsung melalui menu
+          <strong>Profil &rarr; Hapus Akun</strong> di dalam aplikasi Booking Saja, atau dengan
+          menghubungi tim kami melalui email
+          <a href="mailto:admin@bookingsaja.com">admin@bookingsaja.com</a>.
+        </p>
+        <p><a href="terms.html">&larr; Lihat Syarat &amp; Ketentuan</a></p>
+      </div>
+    </main>
+    <footer>&copy; 2026 Booking Saja &mdash; PT CODART SOLUSI DIGITAL</footer>
+  </body>
+</html>
